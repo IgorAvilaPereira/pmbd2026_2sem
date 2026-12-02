@@ -107,7 +107,7 @@ Exemplos possíveis:
 
 ---
 
-## Questão 5 – JOINs e Relatórios (2,0 ponto)
+## Desafio - Questão 5 – JOINs e Relatórios (2,0 ponto)
 
 Implementar consultas utilizando JOIN entre tabelas do sistema.
 
